@@ -1,16 +1,13 @@
+# Hi, I'm Wei Khin Loh
 
+I build practical **Python automation scripts, Playwright web scrapers, Excel/CSV data pipelines, and desktop control panels** focused on reliability, clean structure, and fast turnaround.
 
-<!--
-**louis9696-dot/louis9696-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Core Capabilities
+- **Web Scraping & Browser Automation:** Playwright workflows, pagination, dynamic page handling, and structured exports to Excel (`.xlsx`), CSV, and JSON.
+- **Data Cleaning & Spreadsheet Pipelines:** Multi-file merging, deduplication, format normalization, validation checks, and summary reporting.
+- **Message Routing & Desktop GUIs:** Asynchronous automation workflows, structured logging, and desktop control interfaces (PySide / Web UI).
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- **Languages & Runtime:** Python, Shell / PowerShell, SQLite
+- **Automation & Data:** Playwright, Pandas / Excel processing, Async workflows
+- **Interfaces:** PySide, Web-based control panels
